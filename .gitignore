@@ -1,0 +1,20 @@
+# C++ builds and local test executables
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.dSYM/
+build/
+cmake-build-*/
+a.out
+
+# Local editors
+.vscode/
+.idea/
+.vs/
+*.user
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,55 +1,35 @@
-# DSA-CPP
-# DSA in C++
-This repository contains my **Data Structures and Algorithms** practice in C++.
+# Data Structures and Algorithms in C++
 
+I use this repository to work through Striver’s A2Z roadmap and revisit problems I’ve solved. For each solution, I want to be able to explain **why the approach works**, what it costs, and which edge case is easiest to miss.
+
+[Browse topics](#topics) · [Solution format and testing](ADDING-SOLUTIONS.md)
 
 ## Topics
 
-- Learn the Basics
-- Sorting Techniques
-- Arrays
-- Binary Search
-- Strings
-- Linked List
-- Recursion
-- Bit Manipulation
-- Stack and Queue
-- Sliding Window and Two Pointer
-- Heaps
-- Greedy
-- Binary Trees
-- Binary Search Trees
-- Graphs
-- Dynamic Programming
-- Tries
+I add each folder with its first solution. A linked folder contains code. Plain text marks a planned topic.
 
-## Structure
+| Topic | Folder |
+| --- | --- |
+| Learn the Basics | `01-Learn-the-Basics/` |
+| Sorting Techniques | `02-Sorting-Techniques/` |
+| Arrays | `03-Arrays/` |
+| Binary Search | `04-Binary-Search/` |
+| Strings | `05-Strings/` |
+| Linked List | `06-Linked-List/` |
+| Recursion | `07-Recursion/` |
+| Bit Manipulation | `08-Bit-Manipulation/` |
+| Stack and Queue | `09-Stack-and-Queue/` |
+| Sliding Window and Two Pointers | `10-Sliding-Window-Two-Pointer/` |
+| Heaps | `11-Heaps/` |
+| Greedy | `12-Greedy/` |
+| Binary Trees | `13-Binary-Trees/` |
+| Binary Search Trees | `14-Binary-Search-Trees/` |
+| Graphs | `15-Graphs/` |
+| Dynamic Programming | `16-Dynamic-Programming/` |
+| Tries | `17-Tries/` |
 
-Each topic has its own folder, containing the problems and algorithms I solve while learning that topic.
+## Reading a solution
 
-```text
-dsa-cpp/
-├── 01-Learn-the-Basics/
-├── 02-Sorting-Techniques/
-├── 03-Arrays/
-├── 04-Binary-Search/
-├── 05-Strings/
-├── 06-Linked-List/
-├── 07-Recursion/
-├── 08-Bit-Manipulation/
-├── 09-Stack-and-Queue/
-├── 10-Sliding-Window-Two-Pointer/
-├── 11-Heaps/
-├── 12-Greedy/
-├── 13-Binary-Trees/
-├── 14-Binary-Search-Trees/
-├── 15-Graphs/
-├── 16-Dynamic-Programming/
-└── 17-Tries/
-```
+Each problem has one `.cpp` file. The opening comment links to the problem and explains the key idea, time complexity, auxiliary space, and an edge case. When a problem fits several topics, I keep one copy under the technique I want to revisit.
 
-## Goal
-
-To build a strong foundation in DSA, improve problem-solving skills, and become better at writing efficient C++ solutions.
-
-**Learning → Practicing → Improving**
+Files with `main()` run as standalone programs. For judge submissions such as LeetCode’s `class Solution`, the platform supplies the driver.
